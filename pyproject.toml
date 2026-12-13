@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solar-terms-cn"
+version = "0.1.0"
+description = "Precise Chinese solar terms (二十四节气) computed by ecliptic longitude, Beijing time, zero dependencies"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["solar-terms", "二十四节气", "calendar", "astronomy", "bazi"]
+
+[tool.setuptools.packages.find]
+include = ["solar_terms*"]
